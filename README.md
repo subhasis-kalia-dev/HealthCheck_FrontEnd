@@ -1,52 +1,34 @@
-# 🧠 NutriVision – AI-Powered Food Ingredient Analyzer
+# NutriVision - Frontend
 
+Upload a photo of a food label and get a short AI summary of its ingredients, allergens and additives.
 
-### 🥗 Overview
-**NutriVision** is an AI-powered web application that analyzes food product ingredients from images and provides **health and nutritional insights**.  
-It combines the power of **Google Cloud Vision API** (for text extraction) and **OpenAI’s LLM** (for intelligent food analysis) to help users make informed and safer food choices.
+**Live demo:** https://ingredienthealthcheck.netlify.app
 
-🔗 **Live Project:** [https://ingredienthealthcheck.netlify.app](https://ingredienthealthcheck.netlify.app)
+> The analysis is written by AI and can be wrong. It is not medical advice. If you have an allergy or a health condition, check the label itself.
 
----
+This is the React page. The API is in [HealthCheck_Backend](https://github.com/subhasis-kalia-dev/HealthCheck_Backend).
 
-## 🚀 Features
+## How it works
 
-- 📸 Upload or capture a food product label image  
-- 🔍 Extract ingredients automatically using **Google Cloud Vision API**  
-- 🤖 Analyze extracted ingredients with **OpenAI LLM** (food specialist role)  
-- ⚠️ Identify **harmful or allergenic ingredients** that may cause health issues  
-- 📊 Get clear and concise health insights  
-- 🌐 Deployed using **Netlify (frontend)** and **Render (backend, free tier)**
+1. You choose a photo of a food label.
+2. The backend reads the text with Google Cloud Vision.
+3. OpenAI turns the text into a short summary, shown on the page.
 
----
+## Run locally
 
-## 🧩 Tech Stack
+Needs Node.js 20.19+ or 22.12+.
 
-| Layer | Technology |
-|:------|:------------|
-| Frontend | React, HTML5, CSS3, Bootstrap |
-| Backend | FastAPI |
-| AI & APIs | Google Cloud Vision API, OpenAI REST API |
-| Deployment | Netlify (Frontend), Render (Backend) |
+```bash
+git clone https://github.com/subhasis-kalia-dev/HealthCheck_FrontEnd.git
+cd HealthCheck_FrontEnd
+npm install
+npm run dev
+```
 
----
+Then open the address it prints, usually http://localhost:5173.
 
-## 🧠 How It Works
+The page uses the deployed backend. To use a local one, change `BACKEND_URL` at the top of `src/App.jsx` to `http://localhost:8000`.
 
-1. **Image Upload** → User uploads a food label photo.  
-2. **Text Extraction** → Backend uses **Google Cloud Vision API** to read the ingredient list.  
-3. **AI Analysis** → Extracted text is sent to **OpenAI LLM**, which acts as a food specialist.  
-4. **Insight Generation** → AI returns detailed health insights and safety analysis.  
-5. **Display Results** → Frontend shows a clean, easy-to-read result to the user.
+## Built with
 
----
-
-## 💡 Real-Life Use Cases
-
-- 🧴 Detect allergens or harmful additives (e.g., gluten, MSG, trans fats)  
-- ❤️ Help users with conditions like diabetes, hypertension, or food allergies  
-- 🧠 Educate consumers about nutrition and food safety  
-- 🛒 Empower smarter and healthier product choices  
-
----
-
+React, Vite, Netlify
