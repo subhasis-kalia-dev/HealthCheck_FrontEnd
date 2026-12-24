@@ -16,7 +16,7 @@ This is the React page. The API is in [HealthCheck_Backend](https://github.com/s
 
 ## Run locally
 
-Needs Node.js.
+Needs Node.js 20.19+ or 22.12+.
 
 ```bash
 git clone https://github.com/subhasis-kalia-dev/HealthCheck_FrontEnd.git
@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open the address it prints, usually http://localhost:5173.
 
 The page uses the deployed backend. To use a local one, change `BACKEND_URL` at the top of `src/App.jsx` to `http://localhost:8000`.
 
